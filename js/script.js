@@ -92,3 +92,4 @@ function sendMessage(event) {
     window.location.href = mailtoLink;
 
 }
+
